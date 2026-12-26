@@ -1,19 +1,23 @@
 {
-  "codigo": 1024,
-  "nome": "1.1.1",
-  "arquivo": "controle-universal-1.1.1.apk",
-  "sha256": "4c7cf4cdc9f693e5e1641ded9e9e917b0bc2f5602f52d9ed63e808ffbe21ca49",
-  "tamanho": 109880,
+  "codigo": 1025,
+  "nome": "1.2.0",
+  "arquivo": "controle-universal-1.2.0.apk",
+  "sha256": "0f93320cbce056db9f9bc15b20ece023694da700ac249fa29f0c54cf836257e2",
+  "tamanho": 115444,
   "novidades": [
-    "Início abre a tela inicial em TVs LG mais novas, que ignoravam a tecla.",
-    "Entrada mostra a lista de entradas da TV LG: TV ao vivo e todas as HDMI, com o nome que cada uma tem na TV.",
-    "Em Todos, as entradas aparecem separadas dos apps.",
-    "Apps com o ícone que a própria TV LG usa e nomes mais curtos. Nas outras marcas aparece a primeira letra."
+    "Design novo, com brilho na cor escolhida, e ícone novo do app.",
+    "Aba Apps com os ícones da TV, busca e filtros por tipo.",
+    "Aba Mais funções, com teclas de vídeo e menu, e teclas coloridas junto dos números.",
+    "Apps favoritos e os quatro botões abaixo das setas podem ser escolhidos em Ajustes.",
+    "O aviso de versão nova aparece ao abrir ou voltar para o app. Antes só aparecia quando o app abria do zero.",
+    "A TV aparece com marca e modelo, até a pessoa escolher um nome."
   ],
   "news": [
-    "Home opens the home screen on newer LG TVs, which ignored the key.",
-    "Input shows the LG TV's inputs: live TV and every HDMI, with the name each one has on the TV.",
-    "In All, inputs are listed apart from the apps.",
-    "Apps show the LG TV's own icons and shorter names. Other brands show the first letter."
+    "New design that glows in the color you choose, and a new app icon.",
+    "Apps tab with the TV's icons, search and filters by type.",
+    "More functions tab with video and menu keys, and colored keys next to the numbers.",
+    "Favorite apps and the four buttons below the arrows can be chosen in Settings.",
+    "The new version notice appears when you open or return to the app. It used to appear only on a fresh start.",
+    "The TV shows its brand and model until you choose a name."
   ]
 }

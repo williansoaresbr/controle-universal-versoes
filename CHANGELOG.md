@@ -1,5 +1,23 @@
 # Histórico de versões / Release history
 
+## 1.2.0
+
+- Design novo, com brilho na cor escolhida, e ícone novo do app.
+- Aba Apps com os ícones da TV, busca e filtros por tipo.
+- Aba Mais funções, com teclas de vídeo e menu, e teclas coloridas junto dos números.
+- Apps favoritos e os quatro botões abaixo das setas podem ser escolhidos em Ajustes.
+- O aviso de versão nova aparece ao abrir ou voltar para o app. Antes só aparecia quando o app abria do zero.
+- A TV aparece com marca e modelo, até a pessoa escolher um nome.
+
+**English**
+
+- New design that glows in the color you choose, and a new app icon.
+- Apps tab with the TV's icons, search and filters by type.
+- More functions tab with video and menu keys, and colored keys next to the numbers.
+- Favorite apps and the four buttons below the arrows can be chosen in Settings.
+- The new version notice appears when you open or return to the app. It used to appear only on a fresh start.
+- The TV shows its brand and model until you choose a name.
+
 ## 1.1.1
 
 - Início abre a tela inicial em TVs LG mais novas, que ignoravam a tecla.
