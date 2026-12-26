@@ -1,17 +1,19 @@
 {
-  "codigo": 1023,
-  "nome": "1.1.0",
-  "arquivo": "controle-universal-1.1.0.apk",
-  "sha256": "529c2781fb01ac8af13df2f6e48580d901a90209699084188f50c68b5944004a",
-  "tamanho": 106696,
+  "codigo": 1024,
+  "nome": "1.1.1",
+  "arquivo": "controle-universal-1.1.1.apk",
+  "sha256": "4c7cf4cdc9f693e5e1641ded9e9e917b0bc2f5602f52d9ed63e808ffbe21ca49",
+  "tamanho": 109880,
   "novidades": [
-    "Conexão com TVs LG que bloqueiam o certificado antigo. A autorização continua sendo pedida na tela da TV.",
-    "Reconexão automática quando a TV encerra a conexão.",
-    "Ajustes identifica o adaptador infravermelho USB-C e pede a autorização do Android. O envio de comandos ainda não está pronto."
+    "Início abre a tela inicial em TVs LG mais novas, que ignoravam a tecla.",
+    "Entrada mostra a lista de entradas da TV LG: TV ao vivo e todas as HDMI, com o nome que cada uma tem na TV.",
+    "Em Todos, as entradas aparecem separadas dos apps.",
+    "Apps com o ícone que a própria TV LG usa e nomes mais curtos. Nas outras marcas aparece a primeira letra."
   ],
   "news": [
-    "Connects to LG TVs that block the old certificate. The TV still asks for permission on its screen.",
-    "Reconnects automatically when the TV closes the connection.",
-    "Settings identifies the USB-C infrared adapter and requests Android's permission. Sending commands is not ready yet."
+    "Home opens the home screen on newer LG TVs, which ignored the key.",
+    "Input shows the LG TV's inputs: live TV and every HDMI, with the name each one has on the TV.",
+    "In All, inputs are listed apart from the apps.",
+    "Apps show the LG TV's own icons and shorter names. Other brands show the first letter."
   ]
 }

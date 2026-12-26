@@ -1,5 +1,19 @@
 # Histórico de versões / Release history
 
+## 1.1.1
+
+- Início abre a tela inicial em TVs LG mais novas, que ignoravam a tecla.
+- Entrada mostra a lista de entradas da TV LG: TV ao vivo e todas as HDMI, com o nome que cada uma tem na TV.
+- Em Todos, as entradas aparecem separadas dos apps.
+- Apps com o ícone que a própria TV LG usa e nomes mais curtos. Nas outras marcas aparece a primeira letra.
+
+**English**
+
+- Home opens the home screen on newer LG TVs, which ignored the key.
+- Input shows the LG TV's inputs: live TV and every HDMI, with the name each one has on the TV.
+- In All, inputs are listed apart from the apps.
+- Apps show the LG TV's own icons and shorter names. Other brands show the first letter.
+
 ## 1.1.0
 
 - Conexão com TVs LG que bloqueiam o certificado antigo. A autorização continua sendo pedida na tela da TV.
