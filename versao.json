@@ -1,13 +1,15 @@
 {
-  "codigo": 1032,
-  "nome": "1.7.1",
-  "arquivo": "controle-universal-1.7.1.apk",
-  "sha256": "960e69717dfb783b7ab011ea4a69eb1045ccc73682c7957035b88f9eb48b01de",
-  "tamanho": 134168,
+  "codigo": 1033,
+  "nome": "1.7.2",
+  "arquivo": "controle-universal-1.7.2.apk",
+  "sha256": "1ef76ffc3170b36c5502118a8c6b80483fa2dcf66eef6f72951ecdd023f4ecfb",
+  "tamanho": 134616,
   "novidades": [
-    "Na janela Atualização, o botão é Fechar. Depois só aparece quando há versão nova para adiar."
+    "TV LG: segure Menu para abrir os ajustes completos da TV. Um toque curto continua abrindo os ajustes rápidos.",
+    "Botão Ajustes da TV em Mais funções, que abre os ajustes completos direto."
   ],
   "news": [
-    "In the Update window the button is Close. Later only shows when there is a new version to put off."
+    "LG TV: hold Menu to open the full TV settings. A short tap still opens quick settings.",
+    "A TV settings button in More functions opens the full settings directly."
   ]
 }

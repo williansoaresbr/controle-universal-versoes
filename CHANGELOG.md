@@ -1,5 +1,15 @@
 # Histórico de versões / Release history
 
+## 1.7.2
+
+- TV LG: segure Menu para abrir os ajustes completos da TV. Um toque curto continua abrindo os ajustes rápidos.
+- Botão Ajustes da TV em Mais funções, que abre os ajustes completos direto.
+
+**English**
+
+- LG TV: hold Menu to open the full TV settings. A short tap still opens quick settings.
+- A TV settings button in More functions opens the full settings directly.
+
 ## 1.7.1
 
 - Na janela Atualização, o botão é Fechar. Depois só aparece quando há versão nova para adiar.
