@@ -1,5 +1,17 @@
 # Histórico de versões / Release history
 
+## 1.6.0
+
+- Soundbar: barra para escolher o volume, formato do som recebido e atalho para o SmartThings, onde ficam equalizador, nível dos canais, modo noturno e sincronização. A soundbar não libera esses ajustes pela rede.
+- Modos de som que a soundbar não tem saem da lista ao tocar neles.
+- Nome da TV LG sem o código da região.
+
+**English**
+
+- Soundbar: a slider to set the volume, the incoming sound format and a shortcut to SmartThings, home of the equalizer, channel levels, night mode and sync. The soundbar does not open those settings over the network.
+- Sound modes the soundbar lacks leave the list when you tap them.
+- LG TV name without the region code.
+
 ## 1.5.0
 
 - A tela se organiza conforme o aparelho: fechado, aberto ou deitado. Deitado e fechado, o controle fica em três colunas e as abas vão para a lateral.
