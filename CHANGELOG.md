@@ -1,5 +1,17 @@
 # Histórico de versões / Release history
 
+## 1.7.0
+
+- Sobre no padrão do Rádio Amp: versão atual em destaque, versões anteriores, aparelho e créditos.
+- Atualização no padrão do Rádio Amp, com uma barra só.
+- Todas as janelas ganharam cabeçalho com ícone e botão de fechar.
+
+**English**
+
+- About follows Rádio Amp: current version up front, earlier versions, device and credits.
+- Updating follows Rádio Amp, with a single bar.
+- Every window now has a header with an icon and a close button.
+
 ## 1.6.0
 
 - Soundbar: barra para escolher o volume, formato do som recebido e atalho para o SmartThings, onde ficam equalizador, nível dos canais, modo noturno e sincronização. A soundbar não libera esses ajustes pela rede.
