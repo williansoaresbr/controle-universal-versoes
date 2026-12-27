@@ -1,17 +1,19 @@
 {
-  "codigo": 1039,
-  "nome": "1.8.0",
-  "arquivo": "controle-universal-1.8.0.apk",
-  "sha256": "33f3632bba09010750afa6a307fb4b5a80f18a87c16c936889ac8c5249ac46a3",
-  "tamanho": 140552,
+  "codigo": 1044,
+  "nome": "1.9.0",
+  "arquivo": "controle-universal-1.9.0.apk",
+  "sha256": "2d5f2bc3cc06ba7e712cd8a24ea22e64c87a9e21dd8baa7ada365c77cedc8381",
+  "tamanho": 164232,
   "novidades": [
-    "Estilos, em Ajustes: sete desenhos de controle (Padrão, Painel, Cruz, Clássico, Arco, Relevo e Vidro). Cada um muda a forma e a posição dos botões e combina com qualquer cor de Aparência.",
-    "Aviso Fora da rede quando o celular não está no Wi-Fi da TV, com o nome da rede da TV e um atalho para o Wi-Fi.",
-    "Ao voltar para a rede, o app reconecta sozinho."
+    "Ar-condicionado Hisense pela conta ConnectLife: ligar, temperatura, modo, velocidade e as opções que o modelo tiver. Fica em Adicionar dispositivo.",
+    "Ar-condicionado LG pela conta ThinQ, com a chave pessoal que a LG oferece de graça.",
+    "O ar funciona também fora de casa, pela internet. O login do ConnectLife é feito na página da Hisense, e o app não vê a senha.",
+    "Com VPN para a casa, o app chega na TV mesmo com o celular em outro Wi-Fi."
   ],
   "news": [
-    "Styles, in Settings: seven remote designs (Default, Panel, Cross, Classic, Arc, Relief and Glass). Each one changes the shape and position of the buttons and goes with any color from Appearance.",
-    "An Off the network notice when the phone is not on the TV's Wi-Fi, with the name of the TV's network and a shortcut to Wi-Fi.",
-    "Back on the network, the app reconnects by itself."
+    "Hisense air conditioners through your ConnectLife account: power, temperature, mode, fan speed and the options the model has. Look in Add device.",
+    "LG air conditioners through your ThinQ account, with the free personal token LG provides.",
+    "The AC also works away from home, over the internet. You sign in to ConnectLife on Hisense's page and the app never sees the password.",
+    "With a VPN to your home, the app reaches the TV even when the phone is on another Wi-Fi."
   ]
 }

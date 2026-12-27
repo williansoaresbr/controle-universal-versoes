@@ -1,5 +1,19 @@
 # Histórico de versões / Release history
 
+## 1.9.0
+
+- Ar-condicionado Hisense pela conta ConnectLife: ligar, temperatura, modo, velocidade e as opções que o modelo tiver. Fica em Adicionar dispositivo.
+- Ar-condicionado LG pela conta ThinQ, com a chave pessoal que a LG oferece de graça.
+- O ar funciona também fora de casa, pela internet. O login do ConnectLife é feito na página da Hisense, e o app não vê a senha.
+- Com VPN para a casa, o app chega na TV mesmo com o celular em outro Wi-Fi.
+
+**English**
+
+- Hisense air conditioners through your ConnectLife account: power, temperature, mode, fan speed and the options the model has. Look in Add device.
+- LG air conditioners through your ThinQ account, with the free personal token LG provides.
+- The AC also works away from home, over the internet. You sign in to ConnectLife on Hisense's page and the app never sees the password.
+- With a VPN to your home, the app reaches the TV even when the phone is on another Wi-Fi.
+
 ## 1.8.0
 
 - Estilos, em Ajustes: sete desenhos de controle (Padrão, Painel, Cruz, Clássico, Arco, Relevo e Vidro). Cada um muda a forma e a posição dos botões e combina com qualquer cor de Aparência.
