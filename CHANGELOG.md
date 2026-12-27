@@ -1,5 +1,17 @@
 # Histórico de versões / Release history
 
+## 1.10.1
+
+- Controle por Bluetooth: corrige a conexão que caía logo depois de parear com o HTV. O app agora aceita a conexão que o próprio aparelho abre.
+- Quedas rápidas do Bluetooth voltam sozinhas, sem perder o toque.
+- Se ainda falhar, a tela mostra um registro do que aconteceu.
+
+**English**
+
+- Bluetooth remote: fixes the connection dropping right after pairing with the HTV. The app now accepts the connection the device itself opens.
+- Short Bluetooth drops recover by themselves, without losing the tap.
+- If it still fails, the screen shows a log of what happened.
+
 ## 1.10.0
 
 - Controle por Bluetooth para HTV e outros TV Box: o celular se apresenta como um controle, sem instalar nada no aparelho.

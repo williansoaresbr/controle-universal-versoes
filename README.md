@@ -6,28 +6,26 @@
 
 Controle remoto de TV para Android, sem propaganda. Funciona pelo Wi-Fi de casa.
 
-**Versão atual: 1.10.0** · [Baixar o instalador](controle-universal-1.10.0.apk) · [Histórico](CHANGELOG.md)
+**Versão atual: 1.10.1** · [Baixar o instalador](controle-universal-1.10.1.apk) · [Histórico](CHANGELOG.md)
 
 Precisa de Android 8 ou mais novo. Depois de instalado, o app avisa quando houver versão nova e pergunta antes de instalar.
 
 ### O que mudou
 
-- Controle por Bluetooth para HTV e outros TV Box: o celular se apresenta como um controle, sem instalar nada no aparelho.
-- Pelo Bluetooth funcionam setas, OK, Voltar, Início, Menu, volume, números, vídeo, Touchpad e texto.
-- Ar Hisense: aviso de que a Hisense suspendeu o login fora do app dela, com atalho para o ConnectLife.
-- Trocar de aparelho depressa não mostra mais erro do anterior.
+- Controle por Bluetooth: corrige a conexão que caía logo depois de parear com o HTV. O app agora aceita a conexão que o próprio aparelho abre.
+- Quedas rápidas do Bluetooth voltam sozinhas, sem perder o toque.
+- Se ainda falhar, a tela mostra um registro do que aconteceu.
 
 ## English
 
 An ad-free TV remote for Android. It works over your home Wi-Fi.
 
-**Current version: 1.10.0** · [Download the installer](controle-universal-1.10.0.apk) · [Release history](CHANGELOG.md)
+**Current version: 1.10.1** · [Download the installer](controle-universal-1.10.1.apk) · [Release history](CHANGELOG.md)
 
 Requires Android 8 or later. Once installed, the app tells you about new versions and asks before installing.
 
 ### What changed
 
-- Bluetooth remote for HTV and other TV boxes: the phone acts as a remote, with nothing to install on the device.
-- Arrows, OK, Back, Home, Menu, volume, numbers, video, Touchpad and text work over Bluetooth.
-- Hisense AC: a notice that Hisense suspended sign-ins outside its app, with a shortcut to ConnectLife.
-- Switching devices quickly no longer shows the previous one's error.
+- Bluetooth remote: fixes the connection dropping right after pairing with the HTV. The app now accepts the connection the device itself opens.
+- Short Bluetooth drops recover by themselves, without losing the tap.
+- If it still fails, the screen shows a log of what happened.
