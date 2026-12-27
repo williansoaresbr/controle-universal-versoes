@@ -6,28 +6,30 @@
 
 Controle remoto de TV para Android, sem propaganda. Funciona pelo Wi-Fi de casa.
 
-**Versão atual: 1.3.0** · [Baixar o instalador](controle-universal-1.3.0.apk) · [Histórico](CHANGELOG.md)
+**Versão atual: 1.4.0** · [Baixar o instalador](controle-universal-1.4.0.apk) · [Histórico](CHANGELOG.md)
 
 Precisa de Android 8 ou mais novo. Depois de instalado, o app avisa quando houver versão nova e pergunta antes de instalar.
 
 ### O que mudou
 
-- Soundbars Samsung com Wi-Fi (2024 em diante) entram na busca, com volume, mudo, ligar, graves, modo de som e entrada. Precisam da opção "IP control" ligada no SmartThings.
-- Com a soundbar incluída, os botões de volume da TV falam direto com ela, e o número é o que ela mostra.
-- A TV LG com som externo e sem soundbar incluída não mostra mais um número de volume que não confere.
-- A busca mostra o nome completo do aparelho antes de incluir.
+- Texto no YouTube da LG: o que você escreve vira uma pesquisa aberta na TV. O YouTube usa um teclado próprio, que não recebe texto pela rede.
+- Pesquisar em toda a TV: usa a busca da LG para achar títulos em vários apps, como a Netflix, que não aceita texto digitado de fora.
+- Botão para falar em vez de digitar. A fala vira texto no celular, e você confere antes de enviar.
+- Ponteiro da LG pelo movimento do celular, no Touchpad, com três velocidades.
+- Aviso quando o app aberto na TV não aceita texto.
 
 ## English
 
 An ad-free TV remote for Android. It works over your home Wi-Fi.
 
-**Current version: 1.3.0** · [Download the installer](controle-universal-1.3.0.apk) · [Release history](CHANGELOG.md)
+**Current version: 1.4.0** · [Download the installer](controle-universal-1.4.0.apk) · [Release history](CHANGELOG.md)
 
 Requires Android 8 or later. Once installed, the app tells you about new versions and asks before installing.
 
 ### What changed
 
-- Samsung Wi-Fi soundbars (2024 and later) show up in the search, with volume, mute, power, bass, sound mode and input. They need the "IP control" option turned on in SmartThings.
-- With the soundbar added, the TV's volume buttons talk straight to it and the number is the one it shows.
-- An LG TV with external sound and no soundbar added no longer shows a volume number that does not match.
-- The search shows the device's full name before you add it.
+- Text in YouTube on LG: what you type becomes a search opened on the TV. YouTube uses its own keyboard, which takes no text over the network.
+- Search the whole TV: uses LG's search to find titles in several apps, such as Netflix, which takes no text typed from outside.
+- A button to speak instead of typing. Speech becomes text on the phone, and you check it before sending.
+- LG pointer that follows the phone's motion, in Touchpad, with three speeds.
+- A notice when the app open on the TV does not take text.
