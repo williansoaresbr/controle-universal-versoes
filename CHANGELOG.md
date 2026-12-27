@@ -1,5 +1,19 @@
 # Histórico de versões / Release history
 
+## 1.5.0
+
+- A tela se organiza conforme o aparelho: fechado, aberto ou deitado. Deitado e fechado, o controle fica em três colunas e as abas vão para a lateral.
+- Botões menores e mais bem distribuídos, com uma linha de vídeo no controle.
+- Atualização com etapas, barra de progresso e aviso de instalação. Quando o Android permite, instala sem perguntar de novo.
+- Depois de atualizar, o app mostra o que mudou.
+
+**English**
+
+- The screen arranges itself for a folded, unfolded or sideways device. Folded and sideways, the remote uses three columns and the tabs move to the side.
+- Smaller, better spaced buttons, with a video row on the remote.
+- Updates show steps, a progress bar and an installation notice. When Android allows it, it installs without asking again.
+- After updating, the app shows what changed.
+
 ## 1.4.0
 
 - Texto no YouTube da LG: o que você escreve vira uma pesquisa aberta na TV. O YouTube usa um teclado próprio, que não recebe texto pela rede.
