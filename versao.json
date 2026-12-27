@@ -1,17 +1,13 @@
 {
-  "codigo": 1031,
-  "nome": "1.7.0",
-  "arquivo": "controle-universal-1.7.0.apk",
-  "sha256": "7cf397d82611b6476f4754ff2431ebc9e29344efadf05ddc073b81ad5755e93f",
-  "tamanho": 134036,
+  "codigo": 1032,
+  "nome": "1.7.1",
+  "arquivo": "controle-universal-1.7.1.apk",
+  "sha256": "960e69717dfb783b7ab011ea4a69eb1045ccc73682c7957035b88f9eb48b01de",
+  "tamanho": 134168,
   "novidades": [
-    "Sobre no padrão do Rádio Amp: versão atual em destaque, versões anteriores, aparelho e créditos.",
-    "Atualização no padrão do Rádio Amp, com uma barra só.",
-    "Todas as janelas ganharam cabeçalho com ícone e botão de fechar."
+    "Na janela Atualização, o botão é Fechar. Depois só aparece quando há versão nova para adiar."
   ],
   "news": [
-    "About follows Rádio Amp: current version up front, earlier versions, device and credits.",
-    "Updating follows Rádio Amp, with a single bar.",
-    "Every window now has a header with an icon and a close button."
+    "In the Update window the button is Close. Later only shows when there is a new version to put off."
   ]
 }

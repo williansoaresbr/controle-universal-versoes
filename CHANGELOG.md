@@ -1,5 +1,13 @@
 # Histórico de versões / Release history
 
+## 1.7.1
+
+- Na janela Atualização, o botão é Fechar. Depois só aparece quando há versão nova para adiar.
+
+**English**
+
+- In the Update window the button is Close. Later only shows when there is a new version to put off.
+
 ## 1.7.0
 
 - Sobre no padrão do Rádio Amp: versão atual em destaque, versões anteriores, aparelho e créditos.
