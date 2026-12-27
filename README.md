@@ -6,28 +6,28 @@
 
 Controle remoto de TV para Android, sem propaganda. Funciona pelo Wi-Fi de casa.
 
-**Versão atual: 1.9.0** · [Baixar o instalador](controle-universal-1.9.0.apk) · [Histórico](CHANGELOG.md)
+**Versão atual: 1.10.0** · [Baixar o instalador](controle-universal-1.10.0.apk) · [Histórico](CHANGELOG.md)
 
 Precisa de Android 8 ou mais novo. Depois de instalado, o app avisa quando houver versão nova e pergunta antes de instalar.
 
 ### O que mudou
 
-- Ar-condicionado Hisense pela conta ConnectLife: ligar, temperatura, modo, velocidade e as opções que o modelo tiver. Fica em Adicionar dispositivo.
-- Ar-condicionado LG pela conta ThinQ, com a chave pessoal que a LG oferece de graça.
-- O ar funciona também fora de casa, pela internet. O login do ConnectLife é feito na página da Hisense, e o app não vê a senha.
-- Com VPN para a casa, o app chega na TV mesmo com o celular em outro Wi-Fi.
+- Controle por Bluetooth para HTV e outros TV Box: o celular se apresenta como um controle, sem instalar nada no aparelho.
+- Pelo Bluetooth funcionam setas, OK, Voltar, Início, Menu, volume, números, vídeo, Touchpad e texto.
+- Ar Hisense: aviso de que a Hisense suspendeu o login fora do app dela, com atalho para o ConnectLife.
+- Trocar de aparelho depressa não mostra mais erro do anterior.
 
 ## English
 
 An ad-free TV remote for Android. It works over your home Wi-Fi.
 
-**Current version: 1.9.0** · [Download the installer](controle-universal-1.9.0.apk) · [Release history](CHANGELOG.md)
+**Current version: 1.10.0** · [Download the installer](controle-universal-1.10.0.apk) · [Release history](CHANGELOG.md)
 
 Requires Android 8 or later. Once installed, the app tells you about new versions and asks before installing.
 
 ### What changed
 
-- Hisense air conditioners through your ConnectLife account: power, temperature, mode, fan speed and the options the model has. Look in Add device.
-- LG air conditioners through your ThinQ account, with the free personal token LG provides.
-- The AC also works away from home, over the internet. You sign in to ConnectLife on Hisense's page and the app never sees the password.
-- With a VPN to your home, the app reaches the TV even when the phone is on another Wi-Fi.
+- Bluetooth remote for HTV and other TV boxes: the phone acts as a remote, with nothing to install on the device.
+- Arrows, OK, Back, Home, Menu, volume, numbers, video, Touchpad and text work over Bluetooth.
+- Hisense AC: a notice that Hisense suspended sign-ins outside its app, with a shortcut to ConnectLife.
+- Switching devices quickly no longer shows the previous one's error.

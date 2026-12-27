@@ -1,5 +1,19 @@
 # Histórico de versões / Release history
 
+## 1.10.0
+
+- Controle por Bluetooth para HTV e outros TV Box: o celular se apresenta como um controle, sem instalar nada no aparelho.
+- Pelo Bluetooth funcionam setas, OK, Voltar, Início, Menu, volume, números, vídeo, Touchpad e texto.
+- Ar Hisense: aviso de que a Hisense suspendeu o login fora do app dela, com atalho para o ConnectLife.
+- Trocar de aparelho depressa não mostra mais erro do anterior.
+
+**English**
+
+- Bluetooth remote for HTV and other TV boxes: the phone acts as a remote, with nothing to install on the device.
+- Arrows, OK, Back, Home, Menu, volume, numbers, video, Touchpad and text work over Bluetooth.
+- Hisense AC: a notice that Hisense suspended sign-ins outside its app, with a shortcut to ConnectLife.
+- Switching devices quickly no longer shows the previous one's error.
+
 ## 1.9.0
 
 - Ar-condicionado Hisense pela conta ConnectLife: ligar, temperatura, modo, velocidade e as opções que o modelo tiver. Fica em Adicionar dispositivo.
