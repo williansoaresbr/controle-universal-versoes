@@ -1,5 +1,17 @@
 # Histórico de versões / Release history
 
+## 1.8.0
+
+- Estilos, em Ajustes: sete desenhos de controle (Padrão, Painel, Cruz, Clássico, Arco, Relevo e Vidro). Cada um muda a forma e a posição dos botões e combina com qualquer cor de Aparência.
+- Aviso Fora da rede quando o celular não está no Wi-Fi da TV, com o nome da rede da TV e um atalho para o Wi-Fi.
+- Ao voltar para a rede, o app reconecta sozinho.
+
+**English**
+
+- Styles, in Settings: seven remote designs (Default, Panel, Cross, Classic, Arc, Relief and Glass). Each one changes the shape and position of the buttons and goes with any color from Appearance.
+- An Off the network notice when the phone is not on the TV's Wi-Fi, with the name of the TV's network and a shortcut to Wi-Fi.
+- Back on the network, the app reconnects by itself.
+
 ## 1.7.2
 
 - TV LG: segure Menu para abrir os ajustes completos da TV. Um toque curto continua abrindo os ajustes rápidos.

@@ -1,15 +1,17 @@
 {
-  "codigo": 1033,
-  "nome": "1.7.2",
-  "arquivo": "controle-universal-1.7.2.apk",
-  "sha256": "1ef76ffc3170b36c5502118a8c6b80483fa2dcf66eef6f72951ecdd023f4ecfb",
-  "tamanho": 134616,
+  "codigo": 1039,
+  "nome": "1.8.0",
+  "arquivo": "controle-universal-1.8.0.apk",
+  "sha256": "33f3632bba09010750afa6a307fb4b5a80f18a87c16c936889ac8c5249ac46a3",
+  "tamanho": 140552,
   "novidades": [
-    "TV LG: segure Menu para abrir os ajustes completos da TV. Um toque curto continua abrindo os ajustes rápidos.",
-    "Botão Ajustes da TV em Mais funções, que abre os ajustes completos direto."
+    "Estilos, em Ajustes: sete desenhos de controle (Padrão, Painel, Cruz, Clássico, Arco, Relevo e Vidro). Cada um muda a forma e a posição dos botões e combina com qualquer cor de Aparência.",
+    "Aviso Fora da rede quando o celular não está no Wi-Fi da TV, com o nome da rede da TV e um atalho para o Wi-Fi.",
+    "Ao voltar para a rede, o app reconecta sozinho."
   ],
   "news": [
-    "LG TV: hold Menu to open the full TV settings. A short tap still opens quick settings.",
-    "A TV settings button in More functions opens the full settings directly."
+    "Styles, in Settings: seven remote designs (Default, Panel, Cross, Classic, Arc, Relief and Glass). Each one changes the shape and position of the buttons and goes with any color from Appearance.",
+    "An Off the network notice when the phone is not on the TV's Wi-Fi, with the name of the TV's network and a shortcut to Wi-Fi.",
+    "Back on the network, the app reconnects by itself."
   ]
 }
