@@ -1,5 +1,19 @@
 # Histórico de versões / Release history
 
+## 1.11.0
+
+- Estilo novo: H9, com os botões na mesma ordem do controle do TV Box.
+- Cada aparelho pode ter o seu estilo. Escolha em Ajustes > Estilos ou nas opções do aparelho.
+- No H9, o botão do mouse troca as setas pelo touchpad. O das duas setas volta ao último canal e, segurado, mostra os apps abertos.
+- O backup agora guarda os estilos.
+
+**English**
+
+- New style: H9, with the buttons in the same order as the TV box remote.
+- Each device can have its own style. Pick it in Settings > Styles or in the device options.
+- In H9, the mouse button swaps the arrows for the touchpad. The two-arrow button goes to the last channel and, when held, shows open apps.
+- Backups now keep the styles.
+
 ## 1.10.1
 
 - Controle por Bluetooth: corrige a conexão que caía logo depois de parear com o HTV. O app agora aceita a conexão que o próprio aparelho abre.
