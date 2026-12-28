@@ -1,5 +1,15 @@
 # Histórico de versões / Release history
 
+## 1.13.1
+
+- Texto e voz no TV Box por Bluetooth: o app agora desce até o botão Buscar e dá OK sozinho.
+- Na janela de texto, dá para escolher o que apertar depois de enviar.
+
+**English**
+
+- Text and voice on TV boxes over Bluetooth: the app now moves down to the Search button and presses OK by itself.
+- In the text window, you can pick what to press after sending.
+
 ## 1.13.0
 
 - Conexão com o HTV H9 por Bluetooth: passo a passo novo, pelo menu Bluetooth e com os ícones que aparecem na TV.
