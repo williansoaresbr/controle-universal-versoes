@@ -1,5 +1,17 @@
 # Histórico de versões / Release history
 
+## 1.11.1
+
+- Controle por Bluetooth: TV Box com Android atualizado, como o HTV H9, recusa a primeira conexão feita pelo celular. O app agora mostra como conectar pelo TV Box, uma vez só, e passa a reconectar sozinho.
+- Um toque com a conexão caída não refaz mais o pareamento.
+- Corrige o toque que às vezes era enviado duas vezes depois de reabrir o app.
+
+**English**
+
+- Bluetooth remote: TV boxes with an updated Android, such as the HTV H9, refuse the first connection made by the phone. The app now shows how to connect from the TV box, only once, and then reconnects by itself.
+- Tapping a button while disconnected no longer restarts pairing.
+- Fixes a tap sometimes being sent twice after reopening the app.
+
 ## 1.11.0
 
 - Estilo novo: H9, com os botões na mesma ordem do controle do TV Box.

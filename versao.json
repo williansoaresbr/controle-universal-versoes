@@ -1,19 +1,17 @@
 {
-  "codigo": 1049,
-  "nome": "1.11.0",
-  "arquivo": "controle-universal-1.11.0.apk",
-  "sha256": "6d5a2a2989c8d85b2b8c61e36e4f74d73d6217191d515bcdadbfe9b149f0bb6c",
-  "tamanho": 178576,
+  "codigo": 1052,
+  "nome": "1.11.1",
+  "arquivo": "controle-universal-1.11.1.apk",
+  "sha256": "0d571d9b98d675af48b05f7a7f38dda18c3f4db1988b4b6095b0facaabadde68",
+  "tamanho": 180448,
   "novidades": [
-    "Estilo novo: H9, com os botões na mesma ordem do controle do TV Box.",
-    "Cada aparelho pode ter o seu estilo. Escolha em Ajustes > Estilos ou nas opções do aparelho.",
-    "No H9, o botão do mouse troca as setas pelo touchpad. O das duas setas volta ao último canal e, segurado, mostra os apps abertos.",
-    "O backup agora guarda os estilos."
+    "Controle por Bluetooth: TV Box com Android atualizado, como o HTV H9, recusa a primeira conexão feita pelo celular. O app agora mostra como conectar pelo TV Box, uma vez só, e passa a reconectar sozinho.",
+    "Um toque com a conexão caída não refaz mais o pareamento.",
+    "Corrige o toque que às vezes era enviado duas vezes depois de reabrir o app."
   ],
   "news": [
-    "New style: H9, with the buttons in the same order as the TV box remote.",
-    "Each device can have its own style. Pick it in Settings > Styles or in the device options.",
-    "In H9, the mouse button swaps the arrows for the touchpad. The two-arrow button goes to the last channel and, when held, shows open apps.",
-    "Backups now keep the styles."
+    "Bluetooth remote: TV boxes with an updated Android, such as the HTV H9, refuse the first connection made by the phone. The app now shows how to connect from the TV box, only once, and then reconnects by itself.",
+    "Tapping a button while disconnected no longer restarts pairing.",
+    "Fixes a tap sometimes being sent twice after reopening the app."
   ]
 }
