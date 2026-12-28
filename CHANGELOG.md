@@ -1,5 +1,13 @@
 # Histórico de versões / Release history
 
+## 1.14.0
+
+- Atalhos de filme no TV Box: em Mais > Filme, vá direto a idioma e legenda, resolução, proporção da tela, episódios e outros.
+
+**English**
+
+- Movie shortcuts on TV boxes: under More > Movie, go straight to audio and subtitles, resolution, aspect ratio, episodes and others.
+
 ## 1.13.1
 
 - Texto e voz no TV Box por Bluetooth: o app agora desce até o botão Buscar e dá OK sozinho.

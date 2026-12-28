@@ -1,15 +1,13 @@
 {
-  "codigo": 1059,
-  "nome": "1.13.1",
-  "arquivo": "controle-universal-1.13.1.apk",
-  "sha256": "dc0999859833973295283b5ae449e56859e5ed7d0a863ec7c9da9c8c3eaced27",
-  "tamanho": 190568,
+  "codigo": 1060,
+  "nome": "1.14.0",
+  "arquivo": "controle-universal-1.14.0.apk",
+  "sha256": "33c3b9d316a494a8014a4ff0e000d766e0b5dea01e29dc0d2efd536fd7fb8eec",
+  "tamanho": 192132,
   "novidades": [
-    "Texto e voz no TV Box por Bluetooth: o app agora desce até o botão Buscar e dá OK sozinho.",
-    "Na janela de texto, dá para escolher o que apertar depois de enviar."
+    "Atalhos de filme no TV Box: em Mais > Filme, vá direto a idioma e legenda, resolução, proporção da tela, episódios e outros."
   ],
   "news": [
-    "Text and voice on TV boxes over Bluetooth: the app now moves down to the Search button and presses OK by itself.",
-    "In the text window, you can pick what to press after sending."
+    "Movie shortcuts on TV boxes: under More > Movie, go straight to audio and subtitles, resolution, aspect ratio, episodes and others."
   ]
 }
