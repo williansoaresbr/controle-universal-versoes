@@ -1,15 +1,21 @@
 {
-  "codigo": 1056,
-  "nome": "1.12.0",
-  "arquivo": "controle-universal-1.12.0.apk",
-  "sha256": "323e864966a06e9adf75a7f86fa5b0181852353eb509c5abb2cb3166ac9bdf9e",
-  "tamanho": 186324,
+  "codigo": 1058,
+  "nome": "1.13.0",
+  "arquivo": "controle-universal-1.13.0.apk",
+  "sha256": "4fa27bde6a4f000e3cc7d84490a2b98221274ce76ca16915f53ba2e9f71e9304",
+  "tamanho": 190028,
   "novidades": [
-    "TV Box por Wi-Fi: controla o HTV H9 e outros com Android pela rede, sem Bluetooth. É preciso ligar a depuração no TV Box e autorizar o celular na TV.",
-    "Mostra os apps instalados no TV Box, abre e digita texto."
+    "Conexão com o HTV H9 por Bluetooth: passo a passo novo, pelo menu Bluetooth e com os ícones que aparecem na TV.",
+    "Janelas mais compactas no celular fechado.",
+    "Pausar e Sair corrigidos no TV Box por Bluetooth.",
+    "Ajustar botões: em Dispositivos, nas opções do TV Box, escolha o código das duas setas, Menu, Guia, Info e outros.",
+    "Texto e voz no TV Box já confirmam com OK. Dá para desligar na janela de texto."
   ],
   "news": [
-    "TV box over Wi-Fi: controls the HTV H9 and other Android boxes over the network, without Bluetooth. You need to turn on debugging on the box and authorize the phone on the TV.",
-    "Lists the apps installed on the box, opens them and types text."
+    "Connecting to the HTV H9 over Bluetooth: new step by step, through the Bluetooth menu and with the icons shown on the TV.",
+    "More compact windows on a folded phone.",
+    "Pause and Exit fixed on TV boxes over Bluetooth.",
+    "Adjust buttons: in Devices, in the TV box options, pick the code for the two arrows, Menu, Guide, Info and others.",
+    "Text and voice on the TV box now confirm with OK. You can turn it off in the text window."
   ]
 }

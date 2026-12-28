@@ -1,5 +1,21 @@
 # Histórico de versões / Release history
 
+## 1.13.0
+
+- Conexão com o HTV H9 por Bluetooth: passo a passo novo, pelo menu Bluetooth e com os ícones que aparecem na TV.
+- Janelas mais compactas no celular fechado.
+- Pausar e Sair corrigidos no TV Box por Bluetooth.
+- Ajustar botões: em Dispositivos, nas opções do TV Box, escolha o código das duas setas, Menu, Guia, Info e outros.
+- Texto e voz no TV Box já confirmam com OK. Dá para desligar na janela de texto.
+
+**English**
+
+- Connecting to the HTV H9 over Bluetooth: new step by step, through the Bluetooth menu and with the icons shown on the TV.
+- More compact windows on a folded phone.
+- Pause and Exit fixed on TV boxes over Bluetooth.
+- Adjust buttons: in Devices, in the TV box options, pick the code for the two arrows, Menu, Guide, Info and others.
+- Text and voice on the TV box now confirm with OK. You can turn it off in the text window.
+
 ## 1.12.0
 
 - TV Box por Wi-Fi: controla o HTV H9 e outros com Android pela rede, sem Bluetooth. É preciso ligar a depuração no TV Box e autorizar o celular na TV.
