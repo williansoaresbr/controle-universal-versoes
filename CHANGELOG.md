@@ -1,5 +1,15 @@
 # Histórico de versões / Release history
 
+## 1.12.0
+
+- TV Box por Wi-Fi: controla o HTV H9 e outros com Android pela rede, sem Bluetooth. É preciso ligar a depuração no TV Box e autorizar o celular na TV.
+- Mostra os apps instalados no TV Box, abre e digita texto.
+
+**English**
+
+- TV box over Wi-Fi: controls the HTV H9 and other Android boxes over the network, without Bluetooth. You need to turn on debugging on the box and authorize the phone on the TV.
+- Lists the apps installed on the box, opens them and types text.
+
 ## 1.11.1
 
 - Controle por Bluetooth: TV Box com Android atualizado, como o HTV H9, recusa a primeira conexão feita pelo celular. O app agora mostra como conectar pelo TV Box, uma vez só, e passa a reconectar sozinho.
