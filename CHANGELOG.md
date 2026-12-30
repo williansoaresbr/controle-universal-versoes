@@ -1,5 +1,13 @@
 # Histórico de versões / Release history
 
+## 1.14.1
+
+- TV LG: setas, Voltar e Entradas não param mais de responder depois de um tempo sem uso, como no YouTube.
+
+**English**
+
+- LG TV: arrows, Back and Inputs no longer stop responding after a while without use, such as on YouTube.
+
 ## 1.14.0
 
 - Atalhos de filme no TV Box: em Mais > Filme, vá direto a idioma e legenda, resolução, proporção da tela, episódios e outros.

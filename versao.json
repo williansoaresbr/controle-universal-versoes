@@ -1,13 +1,13 @@
 {
-  "codigo": 1060,
-  "nome": "1.14.0",
-  "arquivo": "controle-universal-1.14.0.apk",
-  "sha256": "33c3b9d316a494a8014a4ff0e000d766e0b5dea01e29dc0d2efd536fd7fb8eec",
-  "tamanho": 192132,
+  "codigo": 1061,
+  "nome": "1.14.1",
+  "arquivo": "controle-universal-1.14.1.apk",
+  "sha256": "98f0e2d0250e39b8886c3323bf67d1d3c1cda806e1732ae1fa22599a53c4173d",
+  "tamanho": 192692,
   "novidades": [
-    "Atalhos de filme no TV Box: em Mais > Filme, vá direto a idioma e legenda, resolução, proporção da tela, episódios e outros."
+    "TV LG: setas, Voltar e Entradas não param mais de responder depois de um tempo sem uso, como no YouTube."
   ],
   "news": [
-    "Movie shortcuts on TV boxes: under More > Movie, go straight to audio and subtitles, resolution, aspect ratio, episodes and others."
+    "LG TV: arrows, Back and Inputs no longer stop responding after a while without use, such as on YouTube."
   ]
 }
